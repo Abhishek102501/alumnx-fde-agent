@@ -5,6 +5,10 @@ A WhatsApp-style AI agent for **Alumnx AI Labs**, built by **Abhishek Dubey**
 
 > Learn AI by building it. Get hired for it.
 
+**Live demo:** [https://alumnx-fde-agent-jk0i.onrender.com](https://alumnx-fde-agent-jk0i.onrender.com) · Health: [https://alumnx-fde-agent-jk0i.onrender.com/api/health](https://alumnx-fde-agent-jk0i.onrender.com/api/health)
+
+> Free Render tier: first load after inactivity may take ~30-50 seconds to wake.
+
 The agent helps users explore Alumnx programs, discover relevant jobs from their
 resume, and gives the Alumnx team an analytics view of what users ask, how
 satisfied they are, and what each conversation costs.
