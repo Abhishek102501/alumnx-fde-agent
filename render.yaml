@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: alumnx-fde-agent
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      # Set these in the Render dashboard — never commit real values.
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ALUMNX_MCP_URL
+        sync: false
+      - key: ADMIN_TOKEN
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.0-flash
